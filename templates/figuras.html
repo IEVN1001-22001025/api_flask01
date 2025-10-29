@@ -1,0 +1,16 @@
+{%extends "layout.html"%}
+{%block contenido%}
+
+{%import"_macros.html" as macros%}
+ <h1>Figuras Geométricas</h1>
+
+ <form action="/figuras" method="get">
+    {{macros.campo1('lado','lado del cuadrado')}}
+    {{macros.campo1('base','base del triangulo','number')}}
+    {{macros.campo1('altura','altura del triangulo')}}
+    {{macros.campo1('radio','Radio del  circulo')}}
+
+     <button type="submit" class="btn btbn-primary">Calcular</button>
+ </form>
+
+    {% endblock%}
